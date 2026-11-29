@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.2
+- New: the issue window (/issues) has a "Copy for Discord" button: it puts the issues in a message ready to paste into a Discord DM (add-ons cannot reach Discord themselves). Routine records such as a throttled auction house or a sound that played are filed under Notes, not counted as issues
+
 ## 1.2.1
 - The spells you keep at a rank and the swap history are now kept per character. Before, every character shared them. Options are still shared. What was saved before goes to the first character that plays.
 
