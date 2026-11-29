@@ -1,6 +1,6 @@
 -- Rankhound: when you learn a higher rank of a spell, it goes on your action bars where the old rank was.
 local ADDON, R = ...
-local VERSION = "1.2.1"
+local VERSION = "1.2.2"
 R.VERSION = VERSION
 
 local DEFAULTS = {
