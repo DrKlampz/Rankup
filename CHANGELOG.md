@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.2.2
+- Fixed: profession buttons on your bars (Apprentice, Journeyman, Expert...) are no longer treated as spell ranks, so they are left exactly as you placed them
 - New: the issue window (/issues) has a "Copy for Discord" button: it puts the issues in a message ready to paste into a Discord DM (add-ons cannot reach Discord themselves). Routine records such as a throttled auction house or a sound that played are filed under Notes, not counted as issues
 
 ## 1.2.1

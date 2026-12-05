@@ -121,6 +121,7 @@ end
 -- Scan: every spell on your bars and whether a higher rank is known
 ---------------------------------------------------------------------------
 -- state: "ok" (already the highest), "up" (a higher rank is available), "keep" (you asked to keep this rank)
+local PROF_TIERS = { Apprentice = true, Journeyman = true, Expert = true, Artisan = true, Master = true, ["Grand Master"] = true }
 function R.Scan()
     local out = {}
     if not (HasAction and GetActionInfo) then return out end
@@ -129,6 +130,9 @@ function R.Scan()
             local kind, id = GetActionInfo(slot)
             if kind == "spell" and type(id) == "number" then
                 local name = SpellName(id)
+                local rk = name and SpellRank(id)
+                -- professions (Apprentice, Journeyman...) are not spell ranks: leave them exactly as the player put them
+                if rk and PROF_TIERS[rk] then name = nil end
                 if name then
                     local best = BestId(name)
                     local e = { slot = slot, id = id, name = name, icon = SpellIcon(id), rank = SpellRank(id), state = "ok" }
