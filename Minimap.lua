@@ -34,6 +34,7 @@ local function Tip(self)
     GameTooltip:AddLine("Right-click: rank up now", 1, 1, 1)
     GameTooltip:AddLine("Shift-click: automatic on / off", 1, 1, 1)
     GameTooltip:AddLine("Ctrl-click: issue log", 1, 1, 1)
+    GameTooltip:AddLine("Alt-click: options and looks", 1, 1, 1)
     GameTooltip:AddLine("Drag: move around the minimap", 0.7, 0.7, 0.7)
     GameTooltip:Show()
 end
@@ -62,6 +63,7 @@ function MM.Create()
     border:SetPoint("TOPLEFT")
     btn:SetScript("OnClick", function(_, button)
         if IsControlKeyDown() and _G.DavidIssues and _G.DavidIssues.Toggle then _G.DavidIssues.Toggle(ADDON_NAME) return end
+        if IsAltKeyDown() and R.WinLook then R.WinLook.Toggle() return end
         if IsShiftKeyDown() then
             R.db.auto = not R.db.auto
             R.Print("automatic rank-up " .. (R.db.auto and "on" or "off"))

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3
+- New: "Options and looks" button in the window (also Alt-click on the minimap button, or the addon list entry) opens the shared look editor: colors, background, border, fonts, scale and profiles for the Rankhound window
+- New: the settings (automatic, chat message, pop-up, sound, minimap button) are also in that options window
+- Changed: bundled fonts and art so the look editor has the same choices as the other add-ons
+
 ## 1.2.2
 - Changed: releases are now packaged and published automatically
 - Fixed: profession buttons on your bars (Apprentice, Journeyman, Expert...) are no longer treated as spell ranks, so they are left exactly as you placed them

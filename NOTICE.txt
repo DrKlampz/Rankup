@@ -1,0 +1,6 @@
+Rankhound - credits and sources
+
+Fonts: the typefaces in the Fonts folder are open-licensed; each one's license is listed in Fonts/LICENSES.txt.
+Look.lua (window customization) is shared with David's other add-ons and is MIT licensed.
+
+Everything else in Rankhound is MIT licensed.

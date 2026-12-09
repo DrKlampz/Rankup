@@ -164,6 +164,7 @@ local function Build()
     ver:SetText("v" .. R.VERSION)
     local close = CreateFrame("Button", nil, win, "UIPanelCloseButton")
     close:SetPoint("TOPRIGHT", 2, 2)
+    win.title, win.closeBtn = title, close
 
     win.summary = win:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     win.summary:SetPoint("TOPLEFT", 14, -46)
@@ -211,8 +212,11 @@ local function Build()
     run:SetPoint("BOTTOMLEFT", 14, 14)
     local refresh = Flat(win, 90, 26, "Refresh", Paint)
     refresh:SetPoint("LEFT", run, "RIGHT", 8, 0)
+    local opts = Flat(win, 120, 26, "Options and looks", function() if R.WinLook then R.WinLook.Toggle() end end)
+    opts:SetPoint("LEFT", refresh, "RIGHT", 8, 0)
+    if R.WinLook then R.WinLook.Attach("main", win) end
     local hint = win:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
-    hint:SetPoint("BOTTOMRIGHT", -14, 20)
+    hint:SetPoint("BOTTOMRIGHT", -14, 52)
     hint:SetText("Click a spell to keep its rank")
 end
 
@@ -261,3 +265,5 @@ function UI.Toast(changed)
     toast:SetAlpha(1)
     toast:Show()
 end
+
+function Rankhound_OnAddonCompartmentClick() UI.Toggle() end
