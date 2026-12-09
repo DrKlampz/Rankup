@@ -12,6 +12,7 @@
 IssueLog.lua
 Core.lua
 Look.lua
+Changelog.lua
 LookSetup.lua
 UI.lua
 Minimap.lua
