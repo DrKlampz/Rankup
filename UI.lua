@@ -190,9 +190,9 @@ local function Build()
 
     win.checks = {}
     local labels = {
-        { "auto", "Rank up automatically after I learn a spell" },
+        { "auto", "Rank up automatically" },
         { "announce", "Say what changed in chat" },
-        { "toast", "Show a pop-up with the spell icons" },
+        { "toast", "Show a pop-up" },
         { "sound", "Play a sound" },
     }
     local prev
