@@ -22,7 +22,6 @@ end
 R.WinLook.Setup({
     options = Options,
     title = "Rankhound",
-    syncDefault = false,
     media = "Interface\\AddOns\\Rankhound\\Media\\",
     db = function() return RankhoundDB end,
     windows = {
