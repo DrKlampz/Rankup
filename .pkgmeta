@@ -1,0 +1,4 @@
+package-as: Rankhound
+
+ignore:
+  - README.md
