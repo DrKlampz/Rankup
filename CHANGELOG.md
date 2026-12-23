@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.5
+
+- Fixed: releases now upload to the CurseForge page (the project ID was missing, so the page was stuck on 1.2.0)
+
 ## 1.2.4
 
 - Fixed: the option labels in the window are shorter so the two columns no longer run into each other
